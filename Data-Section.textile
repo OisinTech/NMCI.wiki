@@ -1,5 +1,25 @@
-Delegate Module
+Category
+***
+"Add Category":https://www.youtube.com/watch?v=Zm836rfHn4s
+"Edit Category":https://www.youtube.com/watch?v=Zm836rfHn4s
 
+Course
+***
+"Add Course":https://www.youtube.com/watch?v=Zm836rfHn4s
+"Edit Course":https://www.youtube.com/watch?v=Zm836rfHn4s
+"Cert Content":https://www.youtube.com/watch?v=Zm836rfHn4s
+
+Category
+***
+"Add Category":https://www.youtube.com/watch?v=Zm836rfHn4s
+"Edit Category":https://www.youtube.com/watch?v=Zm836rfHn4s
+
+Category
+***
+"Add Category":https://www.youtube.com/watch?v=Zm836rfHn4s
+"Edit Category":https://www.youtube.com/watch?v=Zm836rfHn4s
+
+Delegate
 ***
 "Add Delegate":https://www.youtube.com/watch?v=Zm836rfHn4s
-[How to Add Delegate](https://www.youtube.com/watch?v=Zm836rfHn4s)
+"Edit Delegate":https://www.youtube.com/watch?v=Zm836rfHn4s
